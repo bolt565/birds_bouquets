@@ -34,7 +34,7 @@ gem "sitemap_generator", "~> 6.3"
 gem "rack-attack"
 
 # UI components
-gem "view_component", "~> 4.6"
+gem "view_component", "~> 4.14"
 
 # Env vars
 gem "dotenv-rails", groups: [ :development, :test ]
